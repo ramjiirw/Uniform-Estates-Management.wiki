@@ -1,1 +1,1 @@
-
+Welcome to the Idox Estates Management wiki!
